@@ -13,7 +13,7 @@ Two Claude skills that turn an AI model into a hands-on CAD coach for 3D printin
 2. In Claude, open **Plugins** in the sidebar, click **Add**, then **Upload plugin**, and upload each ZIP. See [Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 3. For Claude Code, copy each folder to `~/.claude/skills/`.
 
-**Best setup:** connect Claude to Fusion through Autodesk Fusion's MCP connector, so it can read your model and check each step. Without it, Claude coaches from your descriptions and screenshots.
+**Best setup:** connect Claude to Fusion (or any other AI enabled CAD software) through Autodesk Fusion's MCP connector, so it can read your model and check each step. Without it, Claude coaches from your descriptions and screenshots.
 
 ## Example prompt
 
