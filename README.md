@@ -4,7 +4,7 @@ Two Claude skills that turn an AI model into a hands-on CAD coach for 3D printin
 
 | Skill | What it does |
 | --- | --- |
-| `fusion-cad-coach` | Coaches you through Autodesk Fusion step by step: orientation first, a plain goal and the "why" for every step, a diagram, the complete clicks, and a check of your model after each step. Switches to one action at a time when you're lost. |
+| `fusion-cad-coach` | Coaches you through Autodesk Fusion (or any other AI connected CAD software) step by step: orientation first, a plain goal and the "why" for every step, a diagram, the complete clicks, and a check of your model after each step. Switches to one action at a time when you're lost. |
 | `fdm-part-design` | Print-reliability rules checked on every printable part: layer-line strength and orientation, fillets, bed-edge chamfers, designed-out supports, hole fits, FEA on load-bearing parts, and test pieces before the full print. Written for a Bambu Lab X2D in ASA; edit the printer and material sections for yours. |
 
 ## Install
