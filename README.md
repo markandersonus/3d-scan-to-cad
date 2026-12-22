@@ -2,6 +2,8 @@
 
 Two Claude skills that turn an AI model into a hands-on CAD coach for 3D printing. They were made for, and featured in, the video **Free, Personalized, "Instructor-Led" Training: How I learned to convert 3D scans to CAD models**.
 
+**Watch the video:** https://youtu.be/zP4Vc7d0gD0
+
 | Skill | What it does |
 | --- | --- |
 | `fusion-cad-coach` | Coaches you through Autodesk Fusion (or any other AI connected CAD software) step by step: orientation first, a plain goal and the "why" for every step, a diagram, the complete clicks, and a check of your model after each step. Switches to one action at a time when you're lost. |
